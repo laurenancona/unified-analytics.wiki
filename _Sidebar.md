@@ -1,10 +1,8 @@
 # Main
-1. Audit (_soon_)
-2. [Implement](https://github.com/laurenancona/unified-analytics/README.md)
-   - [Easy Way](https://github.com/laurenancona/unified-analytics/EasyWay.md)
-3. Measure (_soon_)
-4. Analyze (_soon_)
-5. Improve (_soon_)
+1. [Preparation](https://github.com/laurenancona/unified-analytics/blob/gh-pages/prepare-ga.md)
+2. [Configuration](https://github.com/laurenancona/unified-analytics/blob/gh-pages/deploy-tag-manager.md)
+3. Deploy
+4. [Reporting](https://github.com/laurenancona/unified-analytics/blob/gh-pages/reporting.md)
 
 
 ## [Roadmap](https://github.com/laurenancona/unified-analytics/wiki/Roadmap)
