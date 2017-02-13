@@ -8,7 +8,7 @@
 #### [Roadmap](https://github.com/laurenancona/unified-analytics/wiki/Roadmap)
 
 #### Reference
- * [Useful Custom Javascript for Custom HTML tags or JavaScript Variables]
+ * [Useful snippets for custom HTML tags or JavaScript variables]
 
 #### Recommended Reading
  * [FiveThirtyEight: _Why We Still Can't Agree on Web Metrics_](http://fivethirtyeight.com/features/why-we-still-cant-agree-on-web-metrics/)
