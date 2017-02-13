@@ -8,7 +8,7 @@
 #### [Roadmap](https://github.com/laurenancona/unified-analytics/wiki/Roadmap)
 
 #### Reference
- * [Common Custom JavaScript for GTM]
+ * [Common Custom JavaScript for GTM](Common Custom JavaScript for GTM)
 
 #### Recommended Reading
  * [FiveThirtyEight: _Why We Still Can't Agree on Web Metrics_](http://fivethirtyeight.com/features/why-we-still-cant-agree-on-web-metrics/)
